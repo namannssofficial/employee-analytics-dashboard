@@ -1,16 +1,81 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Employee Analytics Dashboard
 
-Currently, two official plugins are available:
+An interactive employee analytics dashboard built with React, Vite, JavaScript and Tailwind CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About the Project
 
-## React Compiler
+The Employee Analytics Dashboard is a frontend project focused on presenting employee-related information through a structured dashboard interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project demonstrates frontend development skills, component-based architecture, UI design, styling and data presentation.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- JavaScript
+- Tailwind CSS 4
+- Vite 8
+- HTML5
+- CSS3
+
+## Key Features
+
+- Dashboard-style user interface
+- Component-based React architecture
+- Responsive layout and styling
+- Employee analytics presentation
+- Modern interface built with Tailwind CSS
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Visual Studio Code (recommended)
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/namannssofficial/employee-analytics-dashboard.git
+   ```
+
+2. Navigate into the project:
+
+   ```bash
+   cd employee-analytics-dashboard
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Project Purpose
+
+This project is part of my frontend development portfolio. It helps demonstrate my ability to build modern dashboard interfaces, work with React components and create structured user interfaces.
+
+## Deployment Status
+
+This repository is maintained for source-code showcasing and portfolio purposes. It is not currently deployed or hosted publicly.
+
+## Author
+
+**Naman Singh Sawhney**
+
+- GitHub: [@namannssofficial](https://github.com/namannssofficial)
+
+---
+
+Built with React, Vite and Tailwind CSS.
